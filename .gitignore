@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Build output
+backend/dist/
+frontend/dist/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Data (screenshots, sqlite db, etc.)
+data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test artifacts
+backend/test-gemini.js
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
